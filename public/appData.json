@@ -1,0 +1,398 @@
+[
+  {
+    "image": "https://i.ibb.co.com/mrL97npT/youtube-app.jpg",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 1,
+    "description": "Get the official YouTube app on Android phones and tablets. See what the world is watching -- from the hottest music videos to what’s popular in gaming, fashion, beauty, news, learning and more.",
+    "size": 120,
+    "reviews": 1000000000,
+    "ratingAvg": 4.2,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000000 },
+      { "name": "2 star", "count": 30000000 },
+      { "name": "3 star", "count": 80000000 },
+      { "name": "4 star", "count": 200000000 },
+      { "name": "5 star", "count": 600000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/78qYG5g/instagram.jpg",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Create & share photos, stories, and reels with friends and family.",
+    "size": 80,
+    "reviews": 500000000,
+    "ratingAvg": 4.0,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000000 },
+      { "name": "2 star", "count": 20000000 },
+      { "name": "3 star", "count": 50000000 },
+      { "name": "4 star", "count": 150000000 },
+      { "name": "5 star", "count": 300000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/mFMdw4BD/tiktok.png",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 3,
+    "description": "TikTok is a leading destination for short-form mobile video. Our mission is to inspire creativity and bring joy.",
+    "size": 150,
+    "reviews": 400000000,
+    "ratingAvg": 4.1,
+    "downloads": 4000000000,
+    "ratings": [
+      { "name": "1 star", "count": 40000000 },
+      { "name": "2 star", "count": 25000000 },
+      { "name": "3 star", "count": 60000000 },
+      { "name": "4 star", "count": 120000000 },
+      { "name": "5 star", "count": 250000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Tz8XR78/facebook.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 4,
+    "description": "Find friends, watch videos, and read the news.",
+    "size": 90,
+    "reviews": 600000000,
+    "ratingAvg": 3.9,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 60000000 },
+      { "name": "2 star", "count": 40000000 },
+      { "name": "3 star", "count": 100000000 },
+      { "name": "4 star", "count": 200000000 },
+      { "name": "5 star", "count": 300000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zH615mbv/whatsapp.jpg",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 5,
+    "description": "Simple. Reliable. Secure.",
+    "size": 70,
+    "reviews": 700000000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000000 },
+      { "name": "2 star", "count": 15000000 },
+      { "name": "3 star", "count": 40000000 },
+      { "name": "4 star", "count": 150000000 },
+      { "name": "5 star", "count": 500000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/hFYq6TCM/Spotify.png",
+    "title": "Spotify: Music and Podcasts",
+    "companyName": "Spotify AB",
+    "id": 6,
+    "description": "With Spotify, you can play millions of songs and podcasts for free.",
+    "size": 100,
+    "reviews": 200000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 20000000 },
+      { "name": "4 star", "count": 60000000 },
+      { "name": "5 star", "count": 140000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/fGx3SyjK/google-map.jpg",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 7,
+    "description": "Navigate your world faster and easier with Google Maps.",
+    "size": 110,
+    "reviews": 300000000,
+    "ratingAvg": 4.2,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000000 },
+      { "name": "2 star", "count": 10000000 },
+      { "name": "3 star", "count": 30000000 },
+      { "name": "4 star", "count": 80000000 },
+      { "name": "5 star", "count": 200000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/1D2f3dB/gmail-app.png",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "Email by Google with spam protection, offline access, and more.",
+    "size": 60,
+    "reviews": 400000000,
+    "ratingAvg": 4.3,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000000 },
+      { "name": "2 star", "count": 15000000 },
+      { "name": "3 star", "count": 40000000 },
+      { "name": "4 star", "count": 100000000 },
+      { "name": "5 star", "count": 250000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/209BcKyz/Google-Photos.png",
+    "title": "Google Photos",
+    "companyName": "Google LLC",
+    "id": 9,
+    "description": "Free up space on your phone, back up your photos and videos, and access them from any device.",
+    "size": 50,
+    "reviews": 500000000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 20000000 },
+      { "name": "4 star", "count": 80000000 },
+      { "name": "5 star", "count": 400000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/F4FM9ZX2/google-messages.webp",
+    "title": "Google Messages",
+    "companyName": "Google LLC",
+    "id": 10,
+    "description": "Google Messages is the official app for texting and RCS chats.",
+    "size": 40,
+    "reviews": 200000000,
+    "ratingAvg": 4.1,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000000 },
+      { "name": "2 star", "count": 10000000 },
+      { "name": "3 star", "count": 25000000 },
+      { "name": "4 star", "count": 50000000 },
+      { "name": "5 star", "count": 150000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/4RjtS5GV/Google-Chrome.png",
+    "title": "Google Chrome",
+    "companyName": "Google LLC",
+    "id": 11,
+    "description": "Fast, secure, easy-to-use mobile browser.",
+    "size": 130,
+    "reviews": 600000000,
+    "ratingAvg": 4.2,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 25000000 },
+      { "name": "2 star", "count": 20000000 },
+      { "name": "3 star", "count": 50000000 },
+      { "name": "4 star", "count": 150000000 },
+      { "name": "5 star", "count": 400000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/Q3dKGQ97/Snapchat.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "id": 12,
+    "description": "Share your world with friends with photos and videos that disappear.",
+    "size": 90,
+    "reviews": 300000000,
+    "ratingAvg": 4.0,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000000 },
+      { "name": "2 star", "count": 15000000 },
+      { "name": "3 star", "count": 40000000 },
+      { "name": "4 star", "count": 80000000 },
+      { "name": "5 star", "count": 200000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/QvD4qmNt/Telegram-logo-svg.webp",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 13,
+    "description": "Fast, secure, powerful messenger.",
+    "size": 60,
+    "reviews": 200000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000000 },
+      { "name": "2 star", "count": 5000000 },
+      { "name": "3 star", "count": 15000000 },
+      { "name": "4 star", "count": 50000000 },
+      { "name": "5 star", "count": 150000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/1tyysXTN/ChatGPT.png",
+    "title": "ChatGPT",
+    "companyName": "OpenAI",
+    "id": 14,
+    "description": "ChatGPT is the official app for OpenAI's AI chatbot.",
+    "size": 70,
+    "reviews": 100000000,
+    "ratingAvg": 4.5,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 70000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/VY2yjpG7/Roblox.webp",
+    "title": "Roblox",
+    "companyName": "Roblox Corporation",
+    "id": 15,
+    "description": "Join millions of people and discover an infinite variety of immersive user-generated 3D experiences.",
+    "size": 200,
+    "reviews": 150000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 20000000 },
+      { "name": "4 star", "count": 50000000 },
+      { "name": "5 star", "count": 120000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/LzhJfmft/Clash-of-Clans.jpg",
+    "title": "Clash of Clans",
+    "companyName": "Supercell",
+    "id": 16,
+    "description": "Epic combat strategy game. Build your village, train your troops & go to battle!",
+    "size": 150,
+    "reviews": 100000000,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000000 },
+      { "name": "2 star", "count": 3000000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 20000000 },
+      { "name": "5 star", "count": 70000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/RT7XsLh8/Candy-Crush-Saga-logo.webp",
+    "title": "Candy Crush Saga",
+    "companyName": "King",
+    "id": 17,
+    "description": "Start playing Candy Crush Saga today – a legendary puzzle game loved by millions of players around the world!",
+    "size": 100,
+    "reviews": 80000000,
+    "ratingAvg": 4.6,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 15000000 },
+      { "name": "5 star", "count": 60000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/XkFCXc0N/subway-surfers.jpg",
+    "title": "Subway Surfers",
+    "companyName": "SYBO Games",
+    "id": 18,
+    "description": "DASH as fast as you can! DODGE the oncoming trains!",
+    "size": 120,
+    "reviews": 50000000,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 40000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zVSbm2Rh/Messenger.webp",
+    "title": "Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 19,
+    "description": "Connect with friends and the world around you on Messenger.",
+    "size": 80,
+    "reviews": 400000000,
+    "ratingAvg": 3.9,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000000 },
+      { "name": "2 star", "count": 30000000 },
+      { "name": "3 star", "count": 80000000 },
+      { "name": "4 star", "count": 150000000 },
+      { "name": "5 star", "count": 200000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/HpVMjWgy/netflix.jpg",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 20,
+    "description": "Watch TV shows and movies recommended for you.",
+    "size": 140,
+    "reviews": 100000000,
+    "ratingAvg": 4.1,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 20000000 },
+      { "name": "4 star", "count": 30000000 },
+      { "name": "5 star", "count": 50000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/7tPp05qw/amazon.jpg",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 21,
+    "description": "Shop millions of products and find great deals.",
+    "size": 110,
+    "reviews": 200000000,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000000 },
+      { "name": "2 star", "count": 8000000 },
+      { "name": "3 star", "count": 20000000 },
+      { "name": "4 star", "count": 50000000 },
+      { "name": "5 star", "count": 120000000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/gMqkt0PC/dropbox.png",
+    "title": "Dropbox",
+    "companyName": "Dropbox, Inc.",
+    "id": 22,
+    "description": "Dropbox allows you to bring all your photos, docs, and videos anywhere and share them easily.",
+    "size": 90,
+    "reviews": 50000000,
+    "ratingAvg": 4.2,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 3000000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 10000000 },
+      { "name": "5 star", "count": 35000000 }
+    ]
+  }
+]
