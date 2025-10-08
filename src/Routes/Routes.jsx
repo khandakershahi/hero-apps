@@ -5,11 +5,13 @@ import MainLayout from '../Layouts/MainLayout';
 import Apps from '../Pages/Apps';
 import Installation from '../Pages/Installation';
 import axios from 'axios';
+import ErrorPage from '../Pages/ErrorPage';
 
 
 const router = createBrowserRouter([
     {
         path: "/",
+        errorElement: <ErrorPage />,
         element: <MainLayout></MainLayout>,
         children: [
             {

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLoaderData } from 'react-router';
+import { Link, useLoaderData } from 'react-router';
 import googleImg from '../assets/google-playstore.png';
 import appleImg from '../assets/apple-app-store.png';
 import bannerImg from '../assets/app-banner.png';
@@ -110,7 +110,7 @@ const Home = () => {
                     </div>
 
                 </div>
-                <button className='btn btn-first !text-white mt-8'>Show All</button>
+                <Link to='/apps' className='btn btn-first !text-white mt-8'>Show All</Link>
             </div>
 
         </div>

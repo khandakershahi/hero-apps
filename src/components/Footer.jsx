@@ -7,7 +7,7 @@ import footerLogo from '../assets/logo.png'
 const Footer = () => {
     return (
 
-        <footer className=" sm:footer-horizontal bg-neutral text-neutral-content p-10">
+        <footer className=" sm:footer-horizontal bg-neutral text-neutral-content p-10 mt-20">
             <div className='footer max-w-[1440px] mx-auto  gap-5'>
 
                 <div className='flex justify-between items-center w-full'>
