@@ -5,14 +5,16 @@ import Footer from '../components/Footer';
 
 const MainLayout = () => {
     return (
-        <div className='max-w-[1440px] mx-auto'>
-            <Header>
+        <div className='max-w-full' >
+            <div className=''>
+                <Header >
 
-            </Header>
-            <div>
-                <Outlet></Outlet>
+                </Header>
+                <div className=''>
+                    <Outlet></Outlet>
+                </div>
+                <Footer></Footer>
             </div>
-            <Footer></Footer>
         </div>
     );
 };
