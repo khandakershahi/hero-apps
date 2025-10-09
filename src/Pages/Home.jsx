@@ -3,13 +3,15 @@ import { Link, useLoaderData } from 'react-router';
 import googleImg from '../assets/google-playstore.png';
 import appleImg from '../assets/apple-app-store.png';
 import bannerImg from '../assets/app-banner.png';
-import Features from '../components/Features';
-import { FaDownload, FaStar } from 'react-icons/fa';
-import demoImg from '../assets/demo-app (1).webp';
+import AppList from '../components/AppList';
 
 const Home = () => {
+
     const data = useLoaderData();
-    console.log(data);
+    const appData = data.slice(0, 8)
+
+
+    // const { id, image, ratingAvg, downloads, title } = data;
 
     return (
         <div className=' flex flex-col justify-center text-center'>
@@ -22,15 +24,15 @@ const Home = () => {
                 <p className='w-full md:w-3xl mx-auto mt-4'>At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.
                     Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                 <div className='flex flex-col md:flex-row gap-5 justify-center mt-6 px-4'>
-                    <button className="btn h-[56px] py-5 px-5 flex items-center gap-2 text-xl font-semibold">
+                    <Link to='https://play.google.com/store/games' className="btn h-[56px] py-5 px-5 flex items-center gap-2 text-xl font-semibold">
                         <img className="w-8 h-auto" src={googleImg} alt="" />
                         Google Play
-                    </button>
+                    </Link>
 
-                    <button className="btn h-[56px] py-5 px-5 flex items-center gap-2 text-xl font-semibold">
+                    <Link to='https://www.apple.com/app-store/' className="btn h-[56px] py-5 px-5 flex items-center gap-2 text-xl font-semibold">
                         <img className="w-8 h-auto" src={appleImg} alt="" />
                         App Store
-                    </button>
+                    </Link>
 
                 </div>
                 {/* banner  */}
@@ -68,46 +70,15 @@ const Home = () => {
                 <h2 className='text-5xl font-bold'>Trending Apps</h2>
                 <p className='text-gray-400 mt-4'>Explore All Trending Apps on the Market developed by us</p>
                 <div className='grid grid-col-1 md:grid-cols-4 mt-8 gap-4 justify-center items-center w-full'>
-                    <div className='card bg-white rounded-xl shadow-xl p-2 w-full'>
-                        <img src={demoImg} alt="" />
-                        <p className='py-2 text-left'>Forest: Focus for Productivity</p>
-                        <div className='flex justify-between items-center'>
-                            <button className='btn text-success'><FaDownload />9M</button>
-                            <button className='btn text-warning'><FaStar />5</button>
-                        </div>
-                    </div>
-                    <div className='card bg-white rounded-xl shadow-xl p-2 w-full'>
-                        <img src={demoImg} alt="" />
-                        <p className='py-2 text-left'>Forest: Focus for Productivity</p>
-                        <div className='flex justify-between items-center'>
-                            <button className='btn text-success'><FaDownload />9M</button>
-                            <button className='btn text-warning'><FaStar />5</button>
-                        </div>
-                    </div>
-                    <div className='card bg-white rounded-xl shadow-xl p-2 w-full'>
-                        <img src={demoImg} alt="" />
-                        <p className='py-2 text-left'>Forest: Focus for Productivity</p>
-                        <div className='flex justify-between items-center'>
-                            <button className='btn text-success'><FaDownload />9M</button>
-                            <button className='btn text-warning'><FaStar />5</button>
-                        </div>
-                    </div>
-                    <div className='card bg-white rounded-xl shadow-xl p-2 w-full'>
-                        <img src={demoImg} alt="" />
-                        <p className='py-2 text-left'>Forest: Focus for Productivity</p>
-                        <div className='flex justify-between items-center'>
-                            <button className='btn text-success'><FaDownload />9M</button>
-                            <button className='btn text-warning'><FaStar />5</button>
-                        </div>
-                    </div>
-                    <div className='card bg-white rounded-xl shadow-xl p-2 w-full'>
-                        <img src={demoImg} alt="" />
-                        <p className='py-2 text-left'>Forest: Focus for Productivity</p>
-                        <div className='flex justify-between items-center'>
-                            <button className='btn text-success'><FaDownload />9M</button>
-                            <button className='btn text-warning'><FaStar />5</button>
-                        </div>
-                    </div>
+                    {
+                        appData.map((app, id) => {
+                            return (
+                                <AppList app={app} key={id} >
+
+                                </AppList>
+                            )
+                        })
+                    }
 
                 </div>
                 <Link to='/apps' className='btn btn-first !text-white mt-8'>Show All</Link>

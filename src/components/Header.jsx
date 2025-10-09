@@ -5,9 +5,9 @@ import Logo from '../assets/logo.png';
 
 const Header = () => {
     const links = <>
-        <Link to='/'><li className='m-2'>Home</li></Link>
-        <Link to='/apps'><li className='m-2'>Apps</li></Link>
-        <Link to='/installation'><li className='m-2'>Installation</li></Link>
+        <Link to='/'><li className='m-2 text-xl'>Home</li></Link>
+        <Link to='/apps'><li className='m-2 text-xl'>Apps</li></Link>
+        <Link to='/installation'><li className='m-2 text-xl'>Installation</li></Link>
     </>
     return (
         <div className='navbar bg-base-100 shadow-sm py-4 mb-20  max-w-full'>

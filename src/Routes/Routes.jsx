@@ -14,6 +14,7 @@ const router = createBrowserRouter([
     {
         path: "/",
         errorElement: <ErrorPage />,
+        hydrateFallbackElement: <p>Loading...</p>,
         element: <MainLayout></MainLayout>,
         children: [
             {
@@ -23,18 +24,18 @@ const router = createBrowserRouter([
             },
             {
                 path: '/apps',
+                loader: () => axios('../appData.json').then(data => data.data),
                 element: <Apps></Apps>
             },
             {
                 path: '/installation',
+                loader: () => axios('../appData.json').then(data => data.data),
                 element: <Installation></Installation>
             },
             {
-                path: '/error',
-                Component: AppError
-            },
-            {
-                path: '/appDetails',
+                path: '/appdetails/:id',
+                loader: () => axios('../appData.json').then(data => data.data),
+                errorElement: <AppError></AppError>,
                 Component: AppDetails
             }
         ]
