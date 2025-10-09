@@ -13,7 +13,7 @@ const ErrorPage = () => {
             <div className='max-w-[1440px] mx-auto flex flex-col place-content-center place-items-center'>
                 <img src={errorImg} alt="" />
                 <div>
-                    <h2 className='text-5xl font-bold'>Oops, page not found!</h2>
+                    <h2 className='text-5xl font-bold text-center pt-4'>Oops, page not found!</h2>
                     <p className='text-gray-400 mt-4 text-center'>The page you are looking for is not available.</p>
                 </div>
                 <Link to='/' className='btn btn-first !text-white mt-8'>Go Back</Link>

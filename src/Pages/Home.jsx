@@ -12,7 +12,7 @@ const Home = () => {
     console.log(data);
 
     return (
-        <div className=' border-2 flex flex-col justify-center text-center'>
+        <div className=' flex flex-col justify-center text-center'>
             <div className='flex flex-col w-full md:max-w-[1440px] mx-auto px-4 md:px-0'>
                 <h1 className='text-6xl md:text-8xl font-bold text-center '>We Build
                     <span className='flex flex-col md:flex-row gap-0 md:gap-6 justify-center'>
@@ -43,7 +43,7 @@ const Home = () => {
             <div className='btn-first p-10 md:p-20 w-full'>
                 <div className='max-w-[1440px] mx-auto !text-white'>
                     <h2 className='text-5xl mb-16'>Trusted by Millions, Built for You</h2>
-                    <div className='flex flex-col md:flex-row justify-between items-center gap-5'>
+                    <div className='max-w-[900px] mx-auto flex flex-col md:flex-row justify-between items-center gap-5'>
                         <div>
                             <p>Total Download</p>
                             <h3 className='font-extrabold text-6xl'>29.6M</h3>

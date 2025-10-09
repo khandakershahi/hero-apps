@@ -11,7 +11,7 @@ const Installation = () => {
             <div className='flex flex-col md:flex-row w-full md:justify-between items-start md:items-center mt-4  gap-4 md:gap-0'>
                 <p className='text-xl font-bold'>1 Apps Found</p>
                 <select class="select appearance-none">
-                    <option disabled selected>Sort</option>
+                    <option disabled selected>Sort by</option>
                     <option>Sort by size</option>
                     <option>Sort by download</option>
 

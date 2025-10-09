@@ -6,6 +6,8 @@ import Apps from '../Pages/Apps';
 import Installation from '../Pages/Installation';
 import axios from 'axios';
 import ErrorPage from '../Pages/ErrorPage';
+import AppError from '../Pages/AppError';
+import AppDetails from '../Pages/AppDetails';
 
 
 const router = createBrowserRouter([
@@ -26,6 +28,14 @@ const router = createBrowserRouter([
             {
                 path: '/installation',
                 element: <Installation></Installation>
+            },
+            {
+                path: '/error',
+                Component: AppError
+            },
+            {
+                path: '/appDetails',
+                Component: AppDetails
             }
         ]
     },
