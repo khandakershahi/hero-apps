@@ -1,20 +1,21 @@
 import React from 'react';
 import Header from '../components/Header';
-import { Outlet } from 'react-router';
+import { Outlet, useNavigation } from 'react-router';
 import Footer from '../components/Footer';
+import Loading from '../components/Loading';
 
 const MainLayout = () => {
-    return (
-        <div className='max-w-full' >
-            <div className=''>
-                <Header >
+    const navigation = useNavigation();
 
-                </Header>
-                <div className=''>
-                    <Outlet></Outlet>
-                </div>
-                <Footer></Footer>
+    const isLoading = navigation.state === 'loading';
+
+    return (
+        <div className="max-w-full">
+            <Header />
+            <div className="">
+                {isLoading ? <Loading /> : <Outlet />}
             </div>
+            <Footer />
         </div>
     );
 };

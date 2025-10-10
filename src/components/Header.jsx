@@ -1,13 +1,13 @@
 import React from 'react';
 import { FaGithub } from 'react-icons/fa';
-import { Link } from 'react-router';
+import { Link, NavLink } from 'react-router';
 import Logo from '../assets/logo.png';
 
 const Header = () => {
     const links = <>
-        <Link to='/'><li className='m-2 text-xl'>Home</li></Link>
-        <Link to='/apps'><li className='m-2 text-xl'>Apps</li></Link>
-        <Link to='/installation'><li className='m-2 text-xl'>Installation</li></Link>
+        <NavLink to='/'><li className='m-2 text-xl'>Home</li></NavLink>
+        <NavLink to='/apps'><li className='m-2 text-xl'>Apps</li></NavLink>
+        <NavLink to='/installation'><li className='m-2 text-xl'>Installation</li></NavLink>
     </>
     return (
         <div className='navbar bg-base-100 shadow-sm py-4 mb-20  max-w-full'>

@@ -14,6 +14,7 @@ import {
 import { useLoaderData, useParams } from 'react-router';
 import { updateList, loadAppList } from '../utils/LocalStorage';
 import { formatDownloads } from '../utils/Helping';
+import { ToastContainer } from 'react-toastify';
 
 const AppDetails = () => {
     const appData = useLoaderData();
@@ -27,7 +28,7 @@ const AppDetails = () => {
 
     const [isInstalled, setIsInstalled] = useState(false);
 
-    // ✅ Check localStorage on mount
+
     useEffect(() => {
         const appList = loadAppList();
         const alreadyInstalled = appList.some((a) => a.id === Number(id));
@@ -43,6 +44,7 @@ const AppDetails = () => {
 
     return (
         <div className="max-w-[1440px] mx-auto flex gap-6 px-3 md:px-0">
+            <ToastContainer />
             <div className="flex flex-col w-full">
                 <div className="flex flex-col md:flex-row gap-12">
                     <div className="w-auto flex justify-center items-center">
@@ -94,6 +96,7 @@ const AppDetails = () => {
                             >
                                 {isInstalled ? 'Installed' : `Install Now (${size}MB)`}
                             </button>
+
                         </div>
                     </div>
                 </div>

@@ -1,3 +1,4 @@
+// src/routes.jsx
 import React from 'react';
 import { createBrowserRouter } from 'react-router';
 import Home from '../Pages/Home';
@@ -8,37 +9,37 @@ import axios from 'axios';
 import ErrorPage from '../Pages/ErrorPage';
 import AppError from '../Pages/AppError';
 import AppDetails from '../Pages/AppDetails';
-
+import Loading from '../components/Loading';
 
 const router = createBrowserRouter([
     {
-        path: "/",
+        path: '/',
         errorElement: <ErrorPage />,
-        hydrateFallbackElement: <p>Loading...</p>,
-        element: <MainLayout></MainLayout>,
+        hydrateFallbackElement: <Loading />,
+        element: <MainLayout />,
         children: [
             {
                 index: true,
-                loader: () => axios('../appData.json').then(data => data.data),
+                loader: () => axios('../appData.json').then((data) => data.data),
                 Component: Home,
             },
             {
                 path: '/apps',
-                loader: () => axios('../appData.json').then(data => data.data),
-                element: <Apps></Apps>
+                loader: () => axios('../appData.json').then((data) => data.data),
+                element: <Apps />,
             },
             {
                 path: '/installation',
-                loader: () => axios('../appData.json').then(data => data.data),
-                element: <Installation></Installation>
+                loader: () => axios('../appData.json').then((data) => data.data),
+                element: <Installation />,
             },
             {
                 path: '/appdetails/:id',
-                loader: () => axios('../appData.json').then(data => data.data),
-                errorElement: <AppError></AppError>,
-                Component: AppDetails
-            }
-        ]
+                loader: () => axios('../appData.json').then((data) => data.data),
+                errorElement: <AppError />,
+                Component: AppDetails,
+            },
+        ],
     },
 ]);
 

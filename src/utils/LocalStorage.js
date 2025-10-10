@@ -1,3 +1,5 @@
+import { toast } from "react-toastify";
+
 const STORAGE_KEY = 'appList';
 
 // get
@@ -21,7 +23,7 @@ export const updateList = (appData) => {
 
         const updatedAppList = [...appList, appData];
         localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedAppList));
-        alert('App successfully added to installed list ✅');
+        toast.success("App Installed!");
     } catch (err) {
         console.log(err);
     }
@@ -33,6 +35,7 @@ export const removeFromAppList = (id) => {
     try {
         const updatedAppList = appList.filter((a) => a.id !== id);
         localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedAppList));
+        toast.success("App Removed!");
     } catch (err) {
         console.log(err);
     }
